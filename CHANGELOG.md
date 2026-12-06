@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.0.3
+
+- fix [bug](https://github.com/ndwarshuis/org-ml/pull/65) for updating narrowed
+  buffers
+
 ## 6.0.2
 
 - fix org-ml-match-do* form bug
